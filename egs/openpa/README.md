@@ -1,9 +1,6 @@
 # OpenPA
 
-This recipe provides single-audio inference and reproducible evaluation of the
-released OpenPA model on SpeechOcean762 and MultiPA.
-
-It also includes the released training configuration in `scripts/train.sh`.
+This recipe provides a reproducible training/evaluation setup for the original [OpenPA](https://arxiv.org/abs/2610.13826) method on speechocean762 and MultiPA.
 
 ## Setup
 
@@ -79,3 +76,19 @@ bash scripts/train.sh --gpu 0
 ```
 
 Outputs are saved under `exp/openpa/`.
+
+## Citation
+
+If you find this repository useful, please cite the following paper:
+
+```bibtex
+@misc{chao2026openpaforcedalignmentfreemultigranularpronunciation,
+      title={OpenPA: Forced-alignment-free Multi-granular Pronunciation Assessment with Mixed-transcript Adaptation}, 
+      author={Fu-An Chao and Bi-Cheng Yan and Berlin Chen},
+      year={2026},
+      eprint={2610.13826},
+      archivePrefix={arXiv},
+      primaryClass={eess.AS},
+      url={https://arxiv.org/abs/2610.13826}, 
+}
+```
