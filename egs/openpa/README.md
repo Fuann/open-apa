@@ -3,6 +3,8 @@
 This recipe provides single-audio inference and reproducible evaluation of the
 released OpenPA model on SpeechOcean762 and MultiPA.
 
+It also includes the released training configuration in `scripts/train.sh`.
+
 ## Setup
 
 Create the environment and install the dependencies:
@@ -68,3 +70,12 @@ exp/openpa-pretrained/evaluation/
 │   └── open/
 └── multipa/
 ```
+
+### D. Training
+
+```bash
+# Prepare/reuse transcripts, train, and evaluate.
+bash scripts/train.sh --gpu 0
+```
+
+Outputs are saved under `exp/openpa/`.

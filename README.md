@@ -8,7 +8,7 @@
 
 Currently supported:
 
-- Recipes: [MultiPA](egs/multipa) and [HiPPO](egs/hippo)
+- Recipes: [MultiPA](egs/multipa), [HiPPO](egs/hippo), and [OpenPA](egs/openpa)
 - Evaluation levels: word and utterance
 
 ## Quick start
